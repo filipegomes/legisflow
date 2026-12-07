@@ -1,0 +1,84 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-12-06 19:21:39.784471",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "nome_camara",
+  "sigla_camara",
+  "municipio",
+  "uf",
+  "endereco",
+  "timbre"
+ ],
+ "fields": [
+  {
+   "fieldname": "nome_camara",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nome da C\u00e2mara",
+   "reqd": 1
+  },
+  {
+   "description": "Ex: CMJG",
+   "fieldname": "sigla_camara",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sigla da C\u00e2mara",
+   "reqd": 1
+  },
+  {
+   "fieldname": "municipio",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Munic\u00edpio",
+   "reqd": 1
+  },
+  {
+   "fieldname": "uf",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "UF",
+   "length": 2,
+   "reqd": 1
+  },
+  {
+   "fieldname": "endereco",
+   "fieldtype": "Small Text",
+   "label": "Endere\u00e7o"
+  },
+  {
+   "fieldname": "timbre",
+   "fieldtype": "Attach Image",
+   "label": "Timbre"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-06 19:25:17.589281",
+ "modified_by": "Administrator",
+ "module": "Nucleo",
+ "name": "Configuracao Institucional",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

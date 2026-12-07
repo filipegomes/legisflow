@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-06 22:07:18.366355",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "usuario",
+  "funcao",
+  "data_inicio",
+  "data_fim",
+  "ativo",
+  "servidor",
+  "matricula"
+ ],
+ "fields": [
+  {
+   "fetch_from": "servidor.usuario",
+   "fieldname": "usuario",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Usu\u00e1rio",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "funcao",
+   "fieldtype": "Select",
+   "label": "Fun\u00e7\u00e3o",
+   "options": "Assessor\nChefe de Gabinete",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "data_inicio",
+   "fieldtype": "Date",
+   "label": "In\u00edcio",
+   "reqd": 1
+  },
+  {
+   "fieldname": "data_fim",
+   "fieldtype": "Date",
+   "label": "Fim"
+  },
+  {
+   "default": "1",
+   "fieldname": "ativo",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Ativo"
+  },
+  {
+   "fieldname": "servidor",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Servidor",
+   "options": "Servidor",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "servidor.matricula",
+   "fieldname": "matricula",
+   "fieldtype": "Data",
+   "label": "Matr\u00edcula",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-07 10:33:14.896039",
+ "modified_by": "Administrator",
+ "module": "Legislativo",
+ "name": "Membro do Gabinete",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
