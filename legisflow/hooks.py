@@ -279,3 +279,22 @@ app_license = "agpl-3.0"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+fixtures = [
+    {
+        "dt": "Role",
+        "filters": [
+            [
+                "role_name",
+                "in",
+                [
+                    "Secretaria Legislativa",
+                    "Primeira-Secretaria",
+                    "Vereador",
+                    "Chefe de Gabinete",
+                    "Assessor de Gabinete",
+                    "Consulta Interna",
+                ],
+            ]
+        ],
+    },
+]

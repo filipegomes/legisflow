@@ -1,0 +1,80 @@
+[
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-06 18:21:12.763390",
+  "name": "Secretaria Legislativa",
+  "restrict_to_domain": null,
+  "role_name": "Secretaria Legislativa",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-06 18:21:28.091827",
+  "name": "Primeira-Secretaria",
+  "restrict_to_domain": null,
+  "role_name": "Primeira-Secretaria",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-06 18:21:36.895443",
+  "name": "Vereador",
+  "restrict_to_domain": null,
+  "role_name": "Vereador",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-06 18:21:44.925201",
+  "name": "Chefe de Gabinete",
+  "restrict_to_domain": null,
+  "role_name": "Chefe de Gabinete",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-06 18:21:53.275750",
+  "name": "Assessor de Gabinete",
+  "restrict_to_domain": null,
+  "role_name": "Assessor de Gabinete",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-06 18:22:01.071794",
+  "name": "Consulta Interna",
+  "restrict_to_domain": null,
+  "role_name": "Consulta Interna",
+  "two_factor_auth": 0
+ }
+]
