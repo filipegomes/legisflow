@@ -25,6 +25,10 @@ Responda sempre em português do Brasil.
 - Funções e classes utilitárias de código em **inglês**.
 - Rótulos e mensagens ao usuário em pt-BR, sempre via `_("...")` (Python) ou `__("...")` (JS).
 - Modules e apps em `snake_case`.
+- Nomes de DocTypes e Modules **sem acento nem cedilha** (`Configuracao Institucional`, `Nucleo`): o Frappe usa o nome para criar pastas e módulos Python. O nome acentuado aparece na tela pela tradução pt-BR.
+- Confira o `fieldname` gerado a partir do label (inclusive em Section Break): o Frappe mantém acentos.
+- Nomeação de registros: Naming Rule "Expression (Old Style)", com pontos (`PARL-.#####`). Não usar `format:`.
+- DocTypes centrais do Frappe (User, Role) não aceitam Custom Field pela interface: criar DocType próprio com Link.
 
 ## Princípios técnicos
 

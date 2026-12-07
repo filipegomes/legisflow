@@ -7,8 +7,6 @@ from frappe.model.document import Document
 
 
 class Servidor(Document):
-	# (mantenha aqui o bloco auto-generated types)
-
 	def validate(self):
 		self.matricula = (self.matricula or "").strip().upper()
 		if not self.matricula:
