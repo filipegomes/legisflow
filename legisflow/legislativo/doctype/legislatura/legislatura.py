@@ -8,8 +8,6 @@ from frappe.utils import getdate
 
 
 class Legislatura(Document):
-	# (mantenha aqui o bloco auto-generated types)
-
 	def validate(self):
 		if getdate(self.data_fim) <= getdate(self.data_inicio):
 			frappe.throw(_("A data de fim deve ser posterior à data de início."))

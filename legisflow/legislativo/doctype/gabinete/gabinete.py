@@ -12,10 +12,7 @@ SIGLA_GABINETE = re.compile(r"^[A-Z0-9]+(-[A-Z0-9]+)*$")
 CHEFE = "Chefe de Gabinete"
 
 
-
 class Gabinete(Document):
-	# (mantenha aqui o bloco auto-generated types)
-
 	def validate(self):
 		self.sigla = (self.sigla or "").strip().upper()
 		self.validate_sigla()
@@ -64,7 +61,9 @@ class Gabinete(Document):
 				continue
 
 			if not servidor.ativo:
-				frappe.throw(_("Linha {0}: o servidor {1} está inativo.").format(membro.idx, membro.matricula))
+				frappe.throw(
+					_("Linha {0}: o servidor {1} está inativo.").format(membro.idx, membro.matricula)
+				)
 
 			if not membro.usuario:
 				frappe.throw(
@@ -74,7 +73,11 @@ class Gabinete(Document):
 				)
 
 			if membro.usuario in usuarios_ativos:
-				frappe.throw(_("Linha {0}: o servidor {1} já está neste gabinete.").format(membro.idx, membro.matricula))
+				frappe.throw(
+					_("Linha {0}: o servidor {1} já está neste gabinete.").format(
+						membro.idx, membro.matricula
+					)
+				)
 			usuarios_ativos.add(membro.usuario)
 
 			if membro.funcao == CHEFE:
@@ -85,7 +88,6 @@ class Gabinete(Document):
 		if chefes_ativos > 1:
 			frappe.throw(_("O gabinete só pode ter um Chefe de Gabinete ativo."))
 
-		
 	def validate_usuario_em_outro_gabinete(self, membro):
 		outro = frappe.db.get_value(
 			"Membro do Gabinete",

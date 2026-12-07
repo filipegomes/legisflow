@@ -7,20 +7,19 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "servidor",
   "usuario",
   "funcao",
+  "matricula",
   "data_inicio",
   "data_fim",
-  "ativo",
-  "servidor",
-  "matricula"
+  "ativo"
  ],
  "fields": [
   {
    "fetch_from": "servidor.usuario",
    "fieldname": "usuario",
    "fieldtype": "Link",
-   "in_list_view": 1,
    "label": "Usu\u00e1rio",
    "options": "User",
    "read_only": 1
@@ -28,6 +27,7 @@
   {
    "fieldname": "funcao",
    "fieldtype": "Select",
+   "in_list_view": 1,
    "label": "Fun\u00e7\u00e3o",
    "options": "Assessor\nChefe de Gabinete",
    "reqd": 1
@@ -63,6 +63,7 @@
    "fetch_from": "servidor.matricula",
    "fieldname": "matricula",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Matr\u00edcula",
    "read_only": 1
   }
@@ -72,7 +73,7 @@
  "istable": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-07 10:33:14.896039",
+ "modified": "2026-12-07 12:19:50.325948",
  "modified_by": "Administrator",
  "module": "Legislativo",
  "name": "Membro do Gabinete",

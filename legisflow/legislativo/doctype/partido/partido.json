@@ -7,17 +7,12 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "partido_pol\u00edtico_section",
+  "section_break_qouv",
   "sigla",
   "nome",
   "ativo"
  ],
  "fields": [
-  {
-   "fieldname": "partido_pol\u00edtico_section",
-   "fieldtype": "Section Break",
-   "label": "Partido Pol\u00edtico"
-  },
   {
    "fieldname": "sigla",
    "fieldtype": "Data",
@@ -37,13 +32,17 @@
    "fieldname": "ativo",
    "fieldtype": "Check",
    "label": "Ativo"
+  },
+  {
+   "fieldname": "section_break_qouv",
+   "fieldtype": "Section Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-06 23:03:46.676385",
+ "modified": "2026-12-07 12:11:51.202333",
  "modified_by": "Administrator",
  "module": "Legislativo",
  "name": "Partido",

@@ -11,14 +11,14 @@ SIGLA_CAMARA = re.compile(r"^[A-Z0-9]{2,10}$")
 
 
 class ConfiguracaoInstitucional(Document):
-
-
 	def validate(self):
 		self.sigla_camara = (self.sigla_camara or "").strip().upper()
 		self.uf = (self.uf or "").strip().upper()
 
 		if not SIGLA_CAMARA.match(self.sigla_camara):
-			frappe.throw(_("A sigla da Câmara deve ter de 2 a 10 letras maiúsculas sem acento ou números. Ex.: CMJG"))
+			frappe.throw(
+				_("A sigla da Câmara deve ter de 2 a 10 letras maiúsculas sem acento ou números. Ex.: CMJG")
+			)
 
 		if len(self.uf) != 2 or not self.uf.isalpha():
 			frappe.throw(_("Informe a UF com duas letras. Ex.: PE"))

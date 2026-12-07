@@ -8,16 +8,16 @@
  "engine": "InnoDB",
  "field_order": [
   "sigla",
+  "sala",
+  "sigla_sala",
   "parlamentar",
   "nome_parlamentar",
   "ativo",
-  "membros",
-  "sala",
-  "sigla_sala"
+  "membros"
  ],
  "fields": [
   {
-   "description": "Iniciais do Parlamentar.",
+   "description": "GAB- seguindo das Iniciais do Parlamentar. Ex.: GAB-PRL",
    "fieldname": "sigla",
    "fieldtype": "Data",
    "in_list_view": 1,
@@ -72,7 +72,7 @@
  "index_web_pages_for_search": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-07 00:38:37.991991",
+ "modified": "2026-12-07 12:20:18.287762",
  "modified_by": "Administrator",
  "module": "Legislativo",
  "name": "Gabinete",
@@ -93,7 +93,6 @@
   },
   {
    "create": 1,
-   "delete": 1,
    "email": 1,
    "export": 1,
    "print": 1,
